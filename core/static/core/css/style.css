@@ -1,0 +1,54 @@
+body {
+    background: dimgray;
+    margin: 0;
+}
+
+.header {
+    background: linear-gradient(90deg, dodgerblue, #d6cb69);
+    display: block;
+    padding: 0 40px;
+    height: 120px;
+}
+
+h1 {
+    font-size: 80px;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    margin-bottom: 20px;
+    display: inline-block;
+    width: 20%;
+    color: black;
+}
+
+.logo {
+    width: 5%;
+    display: inline-block;
+    margin: 20px 3%;
+    vertical-align: bottom;
+    margin-left: -10%;
+}
+
+.buttons {
+    display: block;
+    margin: 20px 3%;
+    width: 40%;
+    float: right;
+}
+
+.icon {
+    width: 10%;
+    margin: 20px 3%;
+    opacity: 0.7;
+    transition-duration: 0.5s;
+}
+.icon:hover {
+    opacity: 1;
+    transform:scale(1.1);
+    transition-duration: 0.2s;
+    box-shadow: 0 2px 3px 0px #678a71;
+    border-radius: 0 0 4px 4px;
+}
+.button {
+    text-decoration: none;
+}

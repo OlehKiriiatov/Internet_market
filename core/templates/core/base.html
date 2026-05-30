@@ -1,0 +1,36 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+    <meta charset="UTF-8">
+    <title>{% block title %}{% endblock title %}</title>
+    <link rel="shortcut icon" type="image/png" href="{% static 'core/img/favicon.ico' %}">
+</head>
+<body>
+    <div class="header">
+        <a href="{% url 'index' %}"><h1>GSM</h1></a>
+        <img src="{% static 'core/img/logo.png' %}" class="logo">
+        <div class="buttons">
+            <a href="{% url 'catalog' %}" class="button">
+                <img src="{% static 'core/img/products.png' %}" class="icon" title="Catalog">
+            </a>
+            <a href="{% url 'delivery' %}" class="button">
+                <img src="{% static 'core/img/delivery.png' %}" class="icon" title="Delivery">
+            </a>
+            <a href="{% url 'cart' %}" class="button">
+                <img src="{% static 'core/img/cart.png' %}" class="icon" title="Cart">
+            </a>
+            <a href="{% url 'profile' %}" class="button">
+                <img src="{% static 'core/img/profile.png' %}" class="icon" title="Profile">
+            </a>
+            <a href="" class="button">
+                <img src="{% static 'core/img/logout.png' %}" class="icon" title="Logout">
+            </a>
+        </div>
+    </div>
+    {% block content %}
+
+    {% endblock content %}
+</body>
+</html>
